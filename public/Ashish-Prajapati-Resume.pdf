@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4439 >>
+stream
+BT /F2 24 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 766 Tm (ASHISH PRAJAPATI) Tj ET
+BT /F1 10.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 753.5 Tm (Full-Stack Developer | AI/ML Enthusiast | Software Developer) Tj ET
+BT /F1 9 Tf 0.35 0.36 0.40 rg 1 0 0 1 56 744.5 Tm (India  |  ap5381545@gmail.com  |  github.com/Anticoder03  |  ashish-prajapati.me) Tj ET
+0.85 0.85 0.85 RG 0.6 w 56 734.5 m 556 734.5 l S
+BT /F2 9 Tf 0.17 0.33 0.78 rg 1 0 0 1 56 709.5 Tm (PROFILE) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 699 Tm (Software developer and BCA student building practical, scalable digital solutions across full-stack) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 689.5 Tm (development, AI/ML, data science, and cloud computing. Learning by building and exploring new technology.) Tj ET
+BT /F2 9 Tf 0.17 0.33 0.78 rg 1 0 0 1 56 670.5 Tm (EXPERIENCE) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 658.5 Tm (Artificial Intelligence and Machine Learning Intern | Elevate Labs) Tj ET
+BT /F1 9 Tf 0.35 0.36 0.40 rg 1 0 0 1 56 647.5 Tm (22 Sep 2025 - 08 Nov 2025) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 632 Tm (Practical exposure to machine learning concepts, model development, and applied AI workflows.) Tj ET
+BT /F2 10 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 620 Tm (Laravel Developer Intern | Enjay IT Solutions Pvt. Ltd. \(Remote\)) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 609.5 Tm (Contributed to Astra CRM using Laravel, PHP, MySQL, and frontend technologies: CRM application) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 594 Tm (development, backend functionality, database integration, UI implementation, and existing architecture.) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 583 Tm (HTML/CSS Developer Internship Program | Nixona Solutions \(additional program, completion unverified\)) Tj ET
+BT /F2 9 Tf 0.17 0.33 0.78 rg 1 0 0 1 56 564 Tm (SELECTED PROJECTS) Tj ET
+BT /F2 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 552.5 Tm (Astra CRM - PHP, Laravel, MySQL, Tailwind CSS, Bootstrap, jQuery, Chart.js) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 538 Tm (CRM for customers, leads, opportunities, tasks, sales, inventory, permissions, and reporting.) Tj ET
+BT /F2 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 526.5 Tm (Churn Prediction - Python, Scikit-learn, Flask, Joblib, Gunicorn, AWS EC2) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 512 Tm (Trained model served through a Flask API and deployed on AWS EC2.) Tj ET
+BT /F2 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 500.5 Tm (Student Performance Analysis - Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 486 Tm (Linear regression study: MSE 4.3059, RMSE 2.075, R2 0.98843.) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 475.5 Tm (Other work: Haimiya Senpai, RK Desai College website, Inventory Management System, AnimeForge,) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 466 Tm (Astra Billing System, Visitor Management System, Hospital Management System, Text Utilities.) Tj ET
+BT /F2 9 Tf 0.17 0.33 0.78 rg 1 0 0 1 56 447 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 437 Tm (Frontend: HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap, jQuery, GSAP) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 427 Tm (Backend: PHP, Laravel, Node.js, Express.js, Python, Django, Flask, Java, Spring Boot, Spring MVC) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 417 Tm (Databases: MySQL, PostgreSQL, SQLite, Supabase) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 407 Tm (AI/ML: NumPy, Pandas, Scikit-learn, XGBoost, MLflow, Matplotlib, Seaborn, LLMs, GGUF, llama.cpp, LM Studio, Hugging Face) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 397 Tm (Cloud & DevOps: AWS, Azure, GCP, Docker, Docker Compose, GitHub Actions, CI/CD, Linux) Tj ET
+BT /F1 9 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 388 Tm (Analytics: SQL, Excel, Power BI, EDA, Data Visualization; Tools: Git, GitHub, VS Code, Netlify, Vercel) Tj ET
+BT /F2 9 Tf 0.17 0.33 0.78 rg 1 0 0 1 56 369 Tm (CERTIFICATIONS & EDUCATION) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 357.5 Tm (AWS: Getting Started with DevOps on AWS \(22 Nov 2025\); AWS CLI Basics) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 346 Tm (Elevate Labs: Artificial Intelligence and Machine Learning Internship) Tj ET
+BT /F1 9.5 Tf 0.12 0.13 0.16 rg 1 0 0 1 56 336.5 Tm (Bachelor of Computer Applications \(BCA\) - institution name to be added) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4887
+%%EOF
