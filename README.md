@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ashish Prajapati - Developer Portfolio
 
 A production-ready React portfolio built with Vite, TypeScript, Tailwind CSS, Framer Motion, GSAP, React Router, and Lucide icons.
@@ -55,3 +56,6 @@ The GitHub panel fetches public profile, repository, and event data from `https:
 - Theme follows the system preference on first visit and can be toggled in the navbar. The choice is saved in `localStorage`.
 - Animations use Framer Motion for component interaction and GSAP ScrollTrigger for scroll-driven sequences.
 - All motion is disabled for `prefers-reduced-motion: reduce`.
+=======
+# Ashish-prajapati-03.github.io
+>>>>>>> 44a4aac16a7c8d49e9b6f9c6f80ac14cab79829e
